@@ -1,6 +1,6 @@
-const CACHE='franx-pwa-v2.9.11.1-smart-food-scan';
+const CACHE='franx-pwa-v2.9.12-legal-staging';
 const AUTH_LIB='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';
-const FILES=['./index.html','./manifest.json','./connect-config.js','./icon-192.png','./icon-512.png'];
+const FILES=['./index.html','./manifest.json','./connect-config.js','./icon-192.png','./icon-512.png','./legal.html','./demo-legal.html'];
 const shell=new URL('./index.html',self.registration.scope).href;
 const root=new URL('./',self.registration.scope).href;
 const assets=new Set(FILES.map(f=>new URL(f,self.registration.scope).href));
